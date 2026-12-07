@@ -411,7 +411,7 @@ $hiddenStripTabs.subscribe((hidden, previous) => {
 })
 
 const paneClosers: Record<string, () => void> = {}
-const paneOpeners: Record<string, () => void> = {}
+export const paneOpeners: Record<string, () => void> = {}
 
 /** Pane ids whose Close an app store owns. True for the main workspace, whose
  *  pane can't leave the tree but whose TAB can still be emptied — the close
